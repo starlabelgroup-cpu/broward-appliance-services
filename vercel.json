@@ -22,6 +22,10 @@
         {
           "key": "Permissions-Policy",
           "value": "camera=(self), microphone=(self), geolocation=(self)"
+        },
+        {
+          "key": "Content-Security-Policy-Report-Only",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: blob: https:; font-src 'self' data: https:; connect-src 'self' https: wss:; media-src 'self' data: blob: https:; frame-src https:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' https:; frame-ancestors 'self'"
         }
       ]
     }
@@ -32,7 +36,7 @@
       "destination": "/favicon.svg"
     },
     {
-      "source": "/((?!assets/|sitemap.xml|robots.txt|llms.txt|llms-full.txt|favicon.ico|favicon.svg|manifest.webmanifest).*)",
+      "source": "/((?:services|areas-served|book|system|(?:refrigerator|washer|dryer|oven-range|dishwasher|freezer-ice-maker|microwave|cooktop|garbage-disposal|wine-cooler)-repair(?:-(?:coral-springs|sunrise|plantation|fort-lauderdale|coconut-creek|pompano-beach|deerfield-beach|margate|tamarac|davie|weston|parkland|lauderhill|hollywood|pembroke-pines|miramar))?|appliance-repair-(?:coral-springs|sunrise|plantation|fort-lauderdale|coconut-creek|pompano-beach|deerfield-beach|margate|tamarac|davie|weston|parkland|lauderhill|hollywood|pembroke-pines|miramar)))/?",
       "destination": "/index.html"
     }
   ]
