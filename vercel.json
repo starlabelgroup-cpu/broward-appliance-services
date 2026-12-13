@@ -36,7 +36,763 @@
       "destination": "/favicon.svg"
     },
     {
-      "source": "/((?:services|areas-served|book|system|(?:refrigerator|washer|dryer|oven-range|dishwasher|freezer-ice-maker|microwave|cooktop|garbage-disposal|wine-cooler)-repair(?:-(?:coral-springs|sunrise|plantation|fort-lauderdale|coconut-creek|pompano-beach|deerfield-beach|margate|tamarac|davie|weston|parkland|lauderhill|hollywood|pembroke-pines|miramar))?|appliance-repair-(?:coral-springs|sunrise|plantation|fort-lauderdale|coconut-creek|pompano-beach|deerfield-beach|margate|tamarac|davie|weston|parkland|lauderhill|hollywood|pembroke-pines|miramar)))/?",
+      "source": "/services",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/areas-served",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/book",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/system",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/refrigerator-repair",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/washer-repair",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-repair",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/oven-range-repair",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dishwasher-repair",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/freezer-ice-maker-repair",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/microwave-repair",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cooktop-repair",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/garbage-disposal-repair",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/wine-cooler-repair",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-coral-springs",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-sunrise",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-plantation",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-fort-lauderdale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-coconut-creek",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-pompano-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-deerfield-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-margate",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-tamarac",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-davie",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-weston",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-parkland",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-lauderhill",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-hollywood",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-pembroke-pines",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/appliance-repair-miramar",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/refrigerator-repair-coral-springs",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/refrigerator-repair-sunrise",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/refrigerator-repair-plantation",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/refrigerator-repair-fort-lauderdale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/refrigerator-repair-coconut-creek",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/refrigerator-repair-pompano-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/refrigerator-repair-deerfield-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/refrigerator-repair-margate",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/refrigerator-repair-tamarac",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/refrigerator-repair-davie",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/refrigerator-repair-weston",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/refrigerator-repair-parkland",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/refrigerator-repair-lauderhill",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/refrigerator-repair-hollywood",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/refrigerator-repair-pembroke-pines",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/refrigerator-repair-miramar",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/washer-repair-coral-springs",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/washer-repair-sunrise",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/washer-repair-plantation",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/washer-repair-fort-lauderdale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/washer-repair-coconut-creek",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/washer-repair-pompano-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/washer-repair-deerfield-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/washer-repair-margate",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/washer-repair-tamarac",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/washer-repair-davie",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/washer-repair-weston",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/washer-repair-parkland",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/washer-repair-lauderhill",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/washer-repair-hollywood",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/washer-repair-pembroke-pines",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/washer-repair-miramar",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-repair-coral-springs",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-repair-sunrise",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-repair-plantation",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-repair-fort-lauderdale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-repair-coconut-creek",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-repair-pompano-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-repair-deerfield-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-repair-margate",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-repair-tamarac",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-repair-davie",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-repair-weston",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-repair-parkland",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-repair-lauderhill",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-repair-hollywood",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-repair-pembroke-pines",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dryer-repair-miramar",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/oven-range-repair-coral-springs",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/oven-range-repair-sunrise",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/oven-range-repair-plantation",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/oven-range-repair-fort-lauderdale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/oven-range-repair-coconut-creek",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/oven-range-repair-pompano-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/oven-range-repair-deerfield-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/oven-range-repair-margate",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/oven-range-repair-tamarac",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/oven-range-repair-davie",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/oven-range-repair-weston",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/oven-range-repair-parkland",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/oven-range-repair-lauderhill",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/oven-range-repair-hollywood",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/oven-range-repair-pembroke-pines",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/oven-range-repair-miramar",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dishwasher-repair-coral-springs",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dishwasher-repair-sunrise",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dishwasher-repair-plantation",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dishwasher-repair-fort-lauderdale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dishwasher-repair-coconut-creek",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dishwasher-repair-pompano-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dishwasher-repair-deerfield-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dishwasher-repair-margate",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dishwasher-repair-tamarac",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dishwasher-repair-davie",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dishwasher-repair-weston",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dishwasher-repair-parkland",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dishwasher-repair-lauderhill",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dishwasher-repair-hollywood",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dishwasher-repair-pembroke-pines",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/dishwasher-repair-miramar",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/freezer-ice-maker-repair-coral-springs",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/freezer-ice-maker-repair-sunrise",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/freezer-ice-maker-repair-plantation",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/freezer-ice-maker-repair-fort-lauderdale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/freezer-ice-maker-repair-coconut-creek",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/freezer-ice-maker-repair-pompano-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/freezer-ice-maker-repair-deerfield-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/freezer-ice-maker-repair-margate",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/freezer-ice-maker-repair-tamarac",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/freezer-ice-maker-repair-davie",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/freezer-ice-maker-repair-weston",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/freezer-ice-maker-repair-parkland",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/freezer-ice-maker-repair-lauderhill",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/freezer-ice-maker-repair-hollywood",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/freezer-ice-maker-repair-pembroke-pines",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/freezer-ice-maker-repair-miramar",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/microwave-repair-coral-springs",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/microwave-repair-sunrise",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/microwave-repair-plantation",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/microwave-repair-fort-lauderdale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/microwave-repair-coconut-creek",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/microwave-repair-pompano-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/microwave-repair-deerfield-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/microwave-repair-margate",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/microwave-repair-tamarac",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/microwave-repair-davie",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/microwave-repair-weston",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/microwave-repair-parkland",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/microwave-repair-lauderhill",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/microwave-repair-hollywood",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/microwave-repair-pembroke-pines",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/microwave-repair-miramar",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cooktop-repair-coral-springs",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cooktop-repair-sunrise",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cooktop-repair-plantation",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cooktop-repair-fort-lauderdale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cooktop-repair-coconut-creek",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cooktop-repair-pompano-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cooktop-repair-deerfield-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cooktop-repair-margate",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cooktop-repair-tamarac",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cooktop-repair-davie",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cooktop-repair-weston",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cooktop-repair-parkland",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cooktop-repair-lauderhill",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cooktop-repair-hollywood",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cooktop-repair-pembroke-pines",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cooktop-repair-miramar",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/garbage-disposal-repair-coral-springs",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/garbage-disposal-repair-sunrise",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/garbage-disposal-repair-plantation",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/garbage-disposal-repair-fort-lauderdale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/garbage-disposal-repair-coconut-creek",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/garbage-disposal-repair-pompano-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/garbage-disposal-repair-deerfield-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/garbage-disposal-repair-margate",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/garbage-disposal-repair-tamarac",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/garbage-disposal-repair-davie",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/garbage-disposal-repair-weston",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/garbage-disposal-repair-parkland",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/garbage-disposal-repair-lauderhill",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/garbage-disposal-repair-hollywood",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/garbage-disposal-repair-pembroke-pines",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/garbage-disposal-repair-miramar",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/wine-cooler-repair-coral-springs",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/wine-cooler-repair-sunrise",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/wine-cooler-repair-plantation",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/wine-cooler-repair-fort-lauderdale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/wine-cooler-repair-coconut-creek",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/wine-cooler-repair-pompano-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/wine-cooler-repair-deerfield-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/wine-cooler-repair-margate",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/wine-cooler-repair-tamarac",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/wine-cooler-repair-davie",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/wine-cooler-repair-weston",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/wine-cooler-repair-parkland",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/wine-cooler-repair-lauderhill",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/wine-cooler-repair-hollywood",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/wine-cooler-repair-pembroke-pines",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/wine-cooler-repair-miramar",
       "destination": "/index.html"
     }
   ]
