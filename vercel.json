@@ -1,1 +1,39 @@
-{"rewrites":[{"destination":"/index.html","source":"/((?!assets/|sitemap.xml|robots.txt|llms.txt|llms-full.txt|favicon.ico|favicon.svg).*)"}]}
+{
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(self), microphone=(self), geolocation=(self)"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/favicon.ico",
+      "destination": "/favicon.svg"
+    },
+    {
+      "source": "/((?!assets/|sitemap.xml|robots.txt|llms.txt|llms-full.txt|favicon.ico|favicon.svg|manifest.webmanifest).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
