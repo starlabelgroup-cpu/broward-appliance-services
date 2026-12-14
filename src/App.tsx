@@ -132,6 +132,7 @@ export default function App() {
               <Link key={n.path} to={n.path} className={n.kinds.includes(route.kind) ? 'on' : ''}>{n.label}</Link>
             ))}
                       <a data-appliance-plus-snippet="header" href="https://appliance-plus-app.vercel.app/?utm_source=browardapplianceservice.com&utm_medium=snippet&utm_campaign=appliance-plus-shopping">Shop Appliances &amp; Parts</a>
+                      <a data-livesphere-snippet="header" href="https://livesphere-bay.vercel.app/?utm_source=browardapplianceservice.com&utm_medium=snippet&utm_campaign=livesphere-live-shopping">LiveSphere</a>
           </nav>
           <div className="header-cta">
             <a className="btn btn-ghost btn-sm" href={PHONE_TEL}><Icon name="phone" size={16} /> {PHONE_DISPLAY}</a>
@@ -144,6 +145,7 @@ export default function App() {
           ))}
           <Link to="/book">Book</Link>
                   <a data-appliance-plus-snippet="header-mobile" href="https://appliance-plus-app.vercel.app/?utm_source=browardapplianceservice.com&utm_medium=snippet&utm_campaign=appliance-plus-shopping">Shop</a>
+                  <a data-livesphere-snippet="header-mobile" href="https://livesphere-bay.vercel.app/?utm_source=browardapplianceservice.com&utm_medium=snippet&utm_campaign=livesphere-live-shopping">Live</a>
         </div>
       </header>
 
@@ -157,11 +159,18 @@ export default function App() {
         {route.kind === 'book' && <BookPage />}
         {route.kind === 'system' && <SystemIndex />}
         {route.kind === 'hub' && (
+          <>
           <section data-appliance-plus-snippet="card" style={{boxSizing:'border-box',maxWidth:880,margin:'24px auto',padding:'0 16px'}}>
             <a href="https://appliance-plus-app.vercel.app/?utm_source=browardapplianceservice.com&utm_medium=snippet&utm_campaign=appliance-plus-shopping" style={{boxSizing:'border-box',display:'flex',flexWrap:'wrap',gap:'8px 16px',alignItems:'center',justifyContent:'space-between',background:'#111',color:'#fff',border:'2px solid #e5161a',borderRadius:14,padding:'18px 20px',textDecoration:'none'}}>
               <span style={{minWidth:0}}><strong style={{display:'block',fontSize:20,lineHeight:1.25}}>Shop Appliances &amp; Parts — Appliance Plus</strong><span style={{display:'block',marginTop:4,color:'#ddd',fontSize:14}}>Appliances and parts from the Top Speed network store.</span></span>
               <span style={{flex:'none',background:'#e5161a',color:'#fff',fontWeight:700,borderRadius:999,padding:'10px 16px'}}>Shop now</span></a>
-          </section>)}
+          </section>
+          <section data-livesphere-snippet="card" style={{boxSizing:'border-box',maxWidth:880,margin:'24px auto',padding:'0 16px'}}>
+            <a href="https://livesphere-bay.vercel.app/?utm_source=browardapplianceservice.com&utm_medium=snippet&utm_campaign=livesphere-live-shopping" style={{boxSizing:'border-box',display:'flex',flexWrap:'wrap',gap:'8px 16px',alignItems:'center',justifyContent:'space-between',background:'#0b1224',color:'#fff',border:'2px solid #37e6a0',borderRadius:14,padding:'18px 20px',textDecoration:'none'}}>
+              <span style={{minWidth:0}}><strong style={{display:'block',fontSize:20,lineHeight:1.25}}>Live Shopping — LiveSphere</strong><span style={{display:'block',marginTop:4,color:'#dbe7ff',fontSize:14}}>Watch live sessions and shop stores and auctions on LiveSphere.</span></span>
+              <span style={{flex:'none',background:'#37e6a0',color:'#06281a',fontWeight:700,borderRadius:999,padding:'10px 16px'}}>Shop live</span></a>
+          </section>
+          </>)}
       </main>
 
       <Footer />
