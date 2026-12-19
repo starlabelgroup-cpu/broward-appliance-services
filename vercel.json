@@ -32,8 +32,20 @@
   ],
   "rewrites": [
     {
+      "source": "/apple-touch-icon.png",
+      "destination": "/api/icon?size=180"
+    },
+    {
+      "source": "/icon-192.png",
+      "destination": "/api/icon?size=192"
+    },
+    {
+      "source": "/icon-512.png",
+      "destination": "/api/icon?size=512"
+    },
+    {
       "source": "/favicon.ico",
-      "destination": "/favicon.svg"
+      "destination": "/api/favicon"
     },
     {
       "source": "/services",
