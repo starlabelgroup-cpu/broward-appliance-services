@@ -123,8 +123,9 @@ export default function App() {
           <Link to="/" className="brand" ariaLabel={`${BRAND} — home`}>
             <Logo size={42} />
             <span>
-              <span className="brand-name">Broward Appliance<br />Services</span>
-              <span className="brand-sub">Operated by {OPERATOR}</span>
+              <span className="brand-name" style={{ color: '#ffffff', lineHeight: 1.05 }}>GET TOP <span style={{ color: '#e81111' }}>SPEED.</span></span>
+              <span className="brand-sub" style={{ display: 'block', color: '#ffffff', fontWeight: 700, textTransform: 'none', letterSpacing: '0.02em', fontSize: '0.82rem' }}>Service. Technology. Intelligence.</span>
+              <span className="brand-sub" style={{ display: 'block', color: '#b9cdf0', fontWeight: 400, textTransform: 'none', letterSpacing: '0.02em', fontSize: '0.72rem' }}>Everything for appliances. Everything connected.</span>
             </span>
           </Link>
           <nav className="main" aria-label="Main">
