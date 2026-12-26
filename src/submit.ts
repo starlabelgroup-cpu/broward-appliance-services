@@ -90,6 +90,7 @@ export function buildBookingPayload(
   form: BookingForm,
   attribution: Attribution,
   page?: string,
+  via: string = BOOKING_VIA,
 ): BookingPayload {
   const applianceNote = form.appliance.trim()
   const issue = applianceNote
@@ -104,7 +105,7 @@ export function buildBookingPayload(
     issue,
     preferredWindow: form.window,
     source: 'WEB_FORM',
-    via: BOOKING_VIA,
+    via,
   }
   if (page) payload.page = page.slice(0, 1000)
   if (attribution.utm_source) payload.utmSource = attribution.utm_source
@@ -143,7 +144,7 @@ export async function submitBooking(payload: BookingPayload): Promise<SubmitResu
   if (typeof (window as any).gtag === 'function') {
     ;(window as any).gtag('event', 'booking_submitted', {
       reference_code: String(reference),
-      via: BOOKING_VIA,
+      via: payload.via,
     })
   }
   return { reference: String(reference) }

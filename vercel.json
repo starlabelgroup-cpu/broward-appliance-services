@@ -48,6 +48,14 @@
       "destination": "/api/favicon"
     },
     {
+      "source": "/brand/pros-badge.png",
+      "destination": "/api/brand?brand=pros"
+    },
+    {
+      "source": "/brand/service-badge.png",
+      "destination": "/api/brand?brand=service"
+    },
+    {
       "source": "/services",
       "destination": "/index.html"
     },
@@ -805,6 +813,18 @@
     },
     {
       "source": "/wine-cooler-repair-miramar",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/property-managers",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/commercial",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/partners",
       "destination": "/index.html"
     }
   ]
